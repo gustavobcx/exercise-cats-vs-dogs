@@ -1,0 +1,11 @@
+cats-and-dogs.zip
+PetImages/**
+cats-v-dogs/**
+my-photos/**
+!my-photos/.gitkeep
+
+01-training-cnn-history.csv
+01-training-cnn.keras
+01-training-cnn.weights.h5
+02-transfer-learning.keras
+02-transfer-learning.weights.h5
